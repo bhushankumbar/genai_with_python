@@ -1,0 +1,98 @@
+[
+  {
+    "customer_id": "C0001",
+    "name": "Joshua Wood",
+    "email": "egarrett@example.net",
+    "city": "Port Taylorside",
+    "signup_date": "2024-07-14",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0002",
+    "name": "Mitchell Weaver",
+    "email": "jsanders@example.org",
+    "city": "Port Sara",
+    "signup_date": "2025-03-12",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0003",
+    "name": "Megan Brown",
+    "email": "turneranthony@example.com",
+    "city": "Larsonfurt",
+    "signup_date": "2025-05-09",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0004",
+    "name": "Robert Wallace",
+    "email": "natashadavis@example.org",
+    "city": "Robinsonchester",
+    "signup_date": "2026-03-15",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0005",
+    "name": "Jennifer Bass",
+    "email": "amanda69@example.org",
+    "city": "Evelyntown",
+    "signup_date": "2024-09-22",
+    "segment": "returning"
+  },
+  {
+    "customer_id": "C0006",
+    "name": "Megan Martin DVM",
+    "email": "reevesjason@example.net",
+    "city": "Justinland",
+    "signup_date": "2025-08-02",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0007",
+    "name": "Wanda Davis",
+    "email": "jenkinsedward@example.com",
+    "city": "Mackville",
+    "signup_date": "2023-09-22",
+    "segment": "returning"
+  },
+  {
+    "customer_id": "C0008",
+    "name": "Pamela Gray",
+    "email": "andrea48@example.org",
+    "city": "West Adrianville",
+    "signup_date": "2026-02-01",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0009",
+    "name": "Tiffany Mata",
+    "email": "cheryl20@example.com",
+    "city": "Michaelberg",
+    "signup_date": "2025-02-21",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0010",
+    "name": "Sergio Hughes",
+    "email": "olivershelia@example.net",
+    "city": "Ryanbury",
+    "signup_date": "2024-10-25",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0011",
+    "name": "David Turner",
+    "email": "alexander69@example.com",
+    "city": "South Christinaberg",
+    "signup_date": "2023-10-17",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0012",
+    "name": "Evelyn Gomez",
+    "email": "chelsea47@example.org",
+    "city": "Lake Andrewstad",
+    "signup_date": "2024-08-09",
+    "segment": "new"
+  }
+]

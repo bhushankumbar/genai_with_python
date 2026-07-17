@@ -1,0 +1,72 @@
+[
+  {
+    "product_id": "P0001",
+    "name": "Game Yourself",
+    "category": "Fashion",
+    "price": 474.45,
+    "stock": 50
+  },
+  {
+    "product_id": "P0002",
+    "name": "City Indicate",
+    "category": "Electronics",
+    "price": 45.49,
+    "stock": 68
+  },
+  {
+    "product_id": "P0003",
+    "name": "Rather Anything",
+    "category": "Electronics",
+    "price": 189.19,
+    "stock": 7
+  },
+  {
+    "product_id": "P0004",
+    "name": "Baby Tend",
+    "category": "Books",
+    "price": 115.2,
+    "stock": 11
+  },
+  {
+    "product_id": "P0005",
+    "name": "North Between",
+    "category": "Sports",
+    "price": 214.9,
+    "stock": 30
+  },
+  {
+    "product_id": "P0006",
+    "name": "History Pass",
+    "category": "Electronics",
+    "price": 280.01,
+    "stock": 7
+  },
+  {
+    "product_id": "P0007",
+    "name": "Article Where",
+    "category": "Books",
+    "price": 70.66,
+    "stock": 28
+  },
+  {
+    "product_id": "P0008",
+    "name": "Movement Difficult",
+    "category": "Books",
+    "price": 474.38,
+    "stock": 73
+  },
+  {
+    "product_id": "P0009",
+    "name": "Always Before",
+    "category": "Books",
+    "price": 204.37,
+    "stock": 28
+  },
+  {
+    "product_id": "P0010",
+    "name": "Leader Kid",
+    "category": "Electronics",
+    "price": 282.77,
+    "stock": 17
+  }
+]

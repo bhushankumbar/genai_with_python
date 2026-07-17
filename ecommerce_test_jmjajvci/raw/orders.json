@@ -1,0 +1,452 @@
+[
+  {
+    "order_id": "O0001",
+    "customer_id": "C0011",
+    "product_id": "P0003",
+    "order_date": "2025-11-17",
+    "quantity": 4,
+    "price": 328.96,
+    "total_amount": 1315.84
+  },
+  {
+    "order_id": "O0002",
+    "customer_id": "C0003",
+    "product_id": "P0009",
+    "order_date": "2025-09-11",
+    "quantity": 1,
+    "price": 189.19,
+    "total_amount": 189.19
+  },
+  {
+    "order_id": "O0003",
+    "customer_id": "C0002",
+    "product_id": "P0009",
+    "order_date": "2025-12-15",
+    "quantity": 2,
+    "price": 28.37,
+    "total_amount": 56.74
+  },
+  {
+    "order_id": "O0004",
+    "customer_id": "C0014",
+    "product_id": "P0007",
+    "order_date": "2026-03-24",
+    "quantity": 1,
+    "price": 127.92,
+    "total_amount": 127.92
+  },
+  {
+    "order_id": "O0005",
+    "customer_id": "C0018",
+    "product_id": "P0007",
+    "order_date": "2025-08-02",
+    "quantity": 1,
+    "price": 415.16,
+    "total_amount": 415.16
+  },
+  {
+    "order_id": "O0006",
+    "customer_id": "C0004",
+    "product_id": "P0004",
+    "order_date": "2025-08-12",
+    "quantity": 5,
+    "price": 474.38,
+    "total_amount": 2371.9
+  },
+  {
+    "order_id": "O0007",
+    "customer_id": "C0019",
+    "product_id": "P0010",
+    "order_date": "2026-05-29",
+    "quantity": 4,
+    "price": 34.3,
+    "total_amount": 137.2
+  },
+  {
+    "order_id": "O0008",
+    "customer_id": "C0008",
+    "product_id": "P0001",
+    "order_date": "2026-02-08",
+    "quantity": 5,
+    "price": 430.65,
+    "total_amount": 2153.25
+  },
+  {
+    "order_id": "O0009",
+    "customer_id": "C0010",
+    "product_id": "P0007",
+    "order_date": "2025-08-20",
+    "quantity": 2,
+    "price": 274.94,
+    "total_amount": 549.88
+  },
+  {
+    "order_id": "O0010",
+    "customer_id": "C0019",
+    "product_id": "P0005",
+    "order_date": "2025-12-04",
+    "quantity": 5,
+    "price": 409.9,
+    "total_amount": 2049.5
+  },
+  {
+    "order_id": "O0011",
+    "customer_id": "C0006",
+    "product_id": "P0002",
+    "order_date": "2026-02-26",
+    "quantity": 5,
+    "price": 289.89,
+    "total_amount": 1449.45
+  },
+  {
+    "order_id": "O0012",
+    "customer_id": "C0007",
+    "product_id": "P0006",
+    "order_date": "2025-08-06",
+    "quantity": 1,
+    "price": 278.39,
+    "total_amount": 278.39
+  },
+  {
+    "order_id": "O0013",
+    "customer_id": "C0003",
+    "product_id": "P0010",
+    "order_date": "2026-07-03",
+    "quantity": 1,
+    "price": 313.31,
+    "total_amount": 313.31
+  },
+  {
+    "order_id": "O0014",
+    "customer_id": "C0016",
+    "product_id": "P0009",
+    "order_date": "2026-01-28",
+    "quantity": 4,
+    "price": 390.84,
+    "total_amount": 1563.36
+  },
+  {
+    "order_id": "O0015",
+    "customer_id": "C0015",
+    "product_id": "P0010",
+    "order_date": "2025-10-06",
+    "quantity": 4,
+    "price": 187.18,
+    "total_amount": 748.72
+  },
+  {
+    "order_id": "O0016",
+    "customer_id": "C0008",
+    "product_id": "P0003",
+    "order_date": "2025-07-29",
+    "quantity": 2,
+    "price": 50.11,
+    "total_amount": 100.22
+  },
+  {
+    "order_id": "O0017",
+    "customer_id": "C0010",
+    "product_id": "P0009",
+    "order_date": "2025-08-17",
+    "quantity": 4,
+    "price": 438.82,
+    "total_amount": 1755.28
+  },
+  {
+    "order_id": "O0018",
+    "customer_id": "C0015",
+    "product_id": "P0005",
+    "order_date": "2025-12-30",
+    "quantity": 5,
+    "price": 490.29,
+    "total_amount": 2451.45
+  },
+  {
+    "order_id": "O0019",
+    "customer_id": "C0004",
+    "product_id": "P0009",
+    "order_date": "2025-12-24",
+    "quantity": 4,
+    "price": 90.83,
+    "total_amount": 363.32
+  },
+  {
+    "order_id": "O0020",
+    "customer_id": "C0011",
+    "product_id": "P0003",
+    "order_date": "2025-08-11",
+    "quantity": 4,
+    "price": 216.63,
+    "total_amount": 866.52
+  },
+  {
+    "order_id": "O0021",
+    "customer_id": "C0003",
+    "product_id": "P0009",
+    "order_date": "2025-10-16",
+    "quantity": 5,
+    "price": 396.66,
+    "total_amount": 1983.3
+  },
+  {
+    "order_id": "O0022",
+    "customer_id": "C0011",
+    "product_id": "P0006",
+    "order_date": "2025-08-19",
+    "quantity": 3,
+    "price": 301.24,
+    "total_amount": 903.72
+  },
+  {
+    "order_id": "O0023",
+    "customer_id": "C0019",
+    "product_id": "P0008",
+    "order_date": "2026-02-14",
+    "quantity": 1,
+    "price": 421.58,
+    "total_amount": 421.58
+  },
+  {
+    "order_id": "O0024",
+    "customer_id": "C0009",
+    "product_id": "P0008",
+    "order_date": "2025-12-26",
+    "quantity": 1,
+    "price": 39.73,
+    "total_amount": 39.73
+  },
+  {
+    "order_id": "O0025",
+    "customer_id": "C0010",
+    "product_id": "P0010",
+    "order_date": "2025-08-06",
+    "quantity": 4,
+    "price": 149.45,
+    "total_amount": 597.8
+  },
+  {
+    "order_id": "O0026",
+    "customer_id": "C0013",
+    "product_id": "P0006",
+    "order_date": "2026-06-01",
+    "quantity": 1,
+    "price": 470.92,
+    "total_amount": 470.92
+  },
+  {
+    "order_id": "O0027",
+    "customer_id": "C0012",
+    "product_id": "P0003",
+    "order_date": "2026-02-19",
+    "quantity": 5,
+    "price": 67.38,
+    "total_amount": 336.9
+  },
+  {
+    "order_id": "O0028",
+    "customer_id": "C0002",
+    "product_id": "P0004",
+    "order_date": "2025-09-01",
+    "quantity": 3,
+    "price": 73.38,
+    "total_amount": 220.14
+  },
+  {
+    "order_id": "O0029",
+    "customer_id": "C0008",
+    "product_id": "P0007",
+    "order_date": "2025-10-09",
+    "quantity": 4,
+    "price": 459.24,
+    "total_amount": 1836.96
+  },
+  {
+    "order_id": "O0030",
+    "customer_id": "C0016",
+    "product_id": "P0002",
+    "order_date": "2026-03-16",
+    "quantity": 2,
+    "price": 230.1,
+    "total_amount": 460.2
+  },
+  {
+    "order_id": "O0031",
+    "customer_id": "C0018",
+    "product_id": "P0005",
+    "order_date": "2026-03-15",
+    "quantity": 2,
+    "price": 411.45,
+    "total_amount": 822.9
+  },
+  {
+    "order_id": "O0032",
+    "customer_id": "C0018",
+    "product_id": "P0005",
+    "order_date": "2026-02-26",
+    "quantity": 4,
+    "price": 493.37,
+    "total_amount": 1973.48
+  },
+  {
+    "order_id": "O0033",
+    "customer_id": "C0013",
+    "product_id": "P0004",
+    "order_date": "2025-08-08",
+    "quantity": 2,
+    "price": 50.66,
+    "total_amount": 101.32
+  },
+  {
+    "order_id": "O0034",
+    "customer_id": "C0005",
+    "product_id": "P0004",
+    "order_date": "2026-02-24",
+    "quantity": 2,
+    "price": 15.91,
+    "total_amount": 31.82
+  },
+  {
+    "order_id": "O0035",
+    "customer_id": "C0019",
+    "product_id": "P0003",
+    "order_date": "2026-02-27",
+    "quantity": 3,
+    "price": 148.15,
+    "total_amount": 444.45
+  },
+  {
+    "order_id": "O0036",
+    "customer_id": "C0005",
+    "product_id": "P0007",
+    "order_date": "2025-12-16",
+    "quantity": 5,
+    "price": 190.93,
+    "total_amount": 954.65
+  },
+  {
+    "order_id": "O0037",
+    "customer_id": "C0019",
+    "product_id": "P0006",
+    "order_date": "2025-08-03",
+    "quantity": 2,
+    "price": 348.34,
+    "total_amount": 696.68
+  },
+  {
+    "order_id": "O0038",
+    "customer_id": "C0017",
+    "product_id": "P0010",
+    "order_date": "2025-10-08",
+    "quantity": 1,
+    "price": 233.76,
+    "total_amount": 233.76
+  },
+  {
+    "order_id": "O0039",
+    "customer_id": "C0018",
+    "product_id": "P0007",
+    "order_date": "2025-08-02",
+    "quantity": 4,
+    "price": 205.5,
+    "total_amount": 822.0
+  },
+  {
+    "order_id": "O0040",
+    "customer_id": "C0004",
+    "product_id": "P0008",
+    "order_date": "2026-02-16",
+    "quantity": 4,
+    "price": 40.5,
+    "total_amount": 162.0
+  },
+  {
+    "order_id": "O0041",
+    "customer_id": "C0003",
+    "product_id": "P0004",
+    "order_date": "2026-06-13",
+    "quantity": 4,
+    "price": 89.53,
+    "total_amount": 358.12
+  },
+  {
+    "order_id": "O0042",
+    "customer_id": "C0011",
+    "product_id": "P0010",
+    "order_date": "2025-09-04",
+    "quantity": 1,
+    "price": 60.17,
+    "total_amount": 60.17
+  },
+  {
+    "order_id": "O0043",
+    "customer_id": "C0019",
+    "product_id": "P0003",
+    "order_date": "2025-11-04",
+    "quantity": 5,
+    "price": 59.72,
+    "total_amount": 298.6
+  },
+  {
+    "order_id": "O0044",
+    "customer_id": "C0012",
+    "product_id": "P0010",
+    "order_date": "2025-12-24",
+    "quantity": 1,
+    "price": 44.45,
+    "total_amount": 44.45
+  },
+  {
+    "order_id": "O0045",
+    "customer_id": "C0007",
+    "product_id": "P0010",
+    "order_date": "2025-09-09",
+    "quantity": 4,
+    "price": 82.79,
+    "total_amount": 331.16
+  },
+  {
+    "order_id": "O0046",
+    "customer_id": "C0009",
+    "product_id": "P0006",
+    "order_date": "2026-02-09",
+    "quantity": 5,
+    "price": 188.44,
+    "total_amount": 942.2
+  },
+  {
+    "order_id": "O0047",
+    "customer_id": "C0004",
+    "product_id": "P0002",
+    "order_date": "2025-08-29",
+    "quantity": 4,
+    "price": 496.62,
+    "total_amount": 1986.48
+  },
+  {
+    "order_id": "O0048",
+    "customer_id": "C0015",
+    "product_id": "P0008",
+    "order_date": "2026-02-21",
+    "quantity": 4,
+    "price": 162.81,
+    "total_amount": 651.24
+  },
+  {
+    "order_id": "O0049",
+    "customer_id": "C0005",
+    "product_id": "P0002",
+    "order_date": "2025-11-11",
+    "quantity": 3,
+    "price": 372.77,
+    "total_amount": 1118.31
+  },
+  {
+    "order_id": "O0050",
+    "customer_id": "C0016",
+    "product_id": "P0003",
+    "order_date": "2026-02-17",
+    "quantity": 5,
+    "price": 21.32,
+    "total_amount": 106.6
+  }
+]

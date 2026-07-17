@@ -1,0 +1,162 @@
+[
+  {
+    "customer_id": "C0001",
+    "name": "Chris Curtis",
+    "email": "nicholsonclinton@example.net",
+    "city": "New Jasonland",
+    "signup_date": "2025-05-19",
+    "segment": "returning"
+  },
+  {
+    "customer_id": "C0002",
+    "name": "David Arnold",
+    "email": "serranodavid@example.org",
+    "city": "New Brendaton",
+    "signup_date": "2024-06-23",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0003",
+    "name": "Scott Roberts",
+    "email": "amberduncan@example.net",
+    "city": "North Bonnie",
+    "signup_date": "2026-04-03",
+    "segment": "returning"
+  },
+  {
+    "customer_id": "C0004",
+    "name": "Brent Joseph",
+    "email": "montgomerytyler@example.net",
+    "city": "Watersmouth",
+    "signup_date": "2026-01-10",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0005",
+    "name": "Heidi Wright",
+    "email": "hollysanchez@example.net",
+    "city": "Aliciamouth",
+    "signup_date": "2025-06-12",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0006",
+    "name": "William Wilson",
+    "email": "vmartin@example.org",
+    "city": "Fisherland",
+    "signup_date": "2025-11-28",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0007",
+    "name": "Sheri Edwards",
+    "email": "brooke97@example.org",
+    "city": "West Thomasland",
+    "signup_date": "2023-10-18",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0008",
+    "name": "Emily Lane",
+    "email": "ymitchell@example.net",
+    "city": "Andrewmouth",
+    "signup_date": "2025-01-18",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0009",
+    "name": "Bruce Brown",
+    "email": "david36@example.com",
+    "city": "Millermouth",
+    "signup_date": "2025-03-30",
+    "segment": "returning"
+  },
+  {
+    "customer_id": "C0010",
+    "name": "Sophia Fuentes",
+    "email": "jasmine56@example.org",
+    "city": "North Gregory",
+    "signup_date": "2024-07-10",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0011",
+    "name": "Alexandria Guerra",
+    "email": "josesmith@example.com",
+    "city": "Chelseamouth",
+    "signup_date": "2024-01-26",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0012",
+    "name": "Kaylee Williamson",
+    "email": "bryantmonica@example.net",
+    "city": "Sandersfurt",
+    "signup_date": "2023-12-23",
+    "segment": "vip"
+  },
+  {
+    "customer_id": "C0013",
+    "name": "Mr. Connor Rollins",
+    "email": "vmartin@example.net",
+    "city": "North Aaronberg",
+    "signup_date": "2025-10-26",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0014",
+    "name": "Jack Johnson",
+    "email": "christinahernandez@example.com",
+    "city": "Carriefort",
+    "signup_date": "2024-01-22",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0015",
+    "name": "John Levine",
+    "email": "fwebb@example.org",
+    "city": "Lake Matthewview",
+    "signup_date": "2025-07-28",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0016",
+    "name": "Candice Johnson",
+    "email": "dwayne80@example.net",
+    "city": "Tiffanyland",
+    "signup_date": "2026-07-01",
+    "segment": "returning"
+  },
+  {
+    "customer_id": "C0017",
+    "name": "Kelly Odonnell",
+    "email": "kelsey88@example.net",
+    "city": "Danaborough",
+    "signup_date": "2024-07-21",
+    "segment": "returning"
+  },
+  {
+    "customer_id": "C0018",
+    "name": "Natalie Perez",
+    "email": "bkelly@example.org",
+    "city": "Thomasborough",
+    "signup_date": "2026-06-25",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0019",
+    "name": "Hailey Stokes",
+    "email": "stephanie51@example.org",
+    "city": "East Theodoremouth",
+    "signup_date": "2024-05-28",
+    "segment": "new"
+  },
+  {
+    "customer_id": "C0020",
+    "name": "Dr. Leonard Smith",
+    "email": "lauren11@example.com",
+    "city": "South Pamela",
+    "signup_date": "2025-05-20",
+    "segment": "new"
+  }
+]

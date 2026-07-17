@@ -1,0 +1,58 @@
+[
+  {
+    "product_id": "P0001",
+    "name": "Economy Person",
+    "category": "Home",
+    "price": 300.39,
+    "stock": 16
+  },
+  {
+    "product_id": "P0002",
+    "name": "Off Case",
+    "category": "Fashion",
+    "price": 458.81,
+    "stock": 60
+  },
+  {
+    "product_id": "P0003",
+    "name": "Hope Whole",
+    "category": "Books",
+    "price": 42.11,
+    "stock": 1
+  },
+  {
+    "product_id": "P0004",
+    "name": "Pm Matter",
+    "category": "Sports",
+    "price": 137.08,
+    "stock": 29
+  },
+  {
+    "product_id": "P0005",
+    "name": "Process Partner",
+    "category": "Home",
+    "price": 497.87,
+    "stock": 60
+  },
+  {
+    "product_id": "P0006",
+    "name": "Attorney Police",
+    "category": "Books",
+    "price": 419.87,
+    "stock": 60
+  },
+  {
+    "product_id": "P0007",
+    "name": "Add When",
+    "category": "Sports",
+    "price": 323.14,
+    "stock": 19
+  },
+  {
+    "product_id": "P0008",
+    "name": "Third Manager",
+    "category": "Home",
+    "price": 321.08,
+    "stock": 66
+  }
+]
